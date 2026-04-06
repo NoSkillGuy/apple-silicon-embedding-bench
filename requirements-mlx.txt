@@ -1,0 +1,6 @@
+# Optional: MLX path (`python runner.py compare`). Install after requirements.txt:
+#   pip install -r requirements.txt -r requirements-mlx.txt
+
+mlx>=0.25.0
+mlx-vlm>=0.3.0
+mlx-embeddings>=0.1.0
